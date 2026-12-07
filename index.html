@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chelsa Jo Agatha | Personal Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Bootstrap 5 CSS Framework -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="80">
+
+  <!-- Dekorasi Animasi Melayang Lucu di Latar Belakang -->
+  <div class="floating-decorations" aria-hidden="true">
+    <span class="float-item item-1">🌸</span>
+    <span class="float-item item-2">✨</span>
+    <span class="float-item item-3">🩷</span>
+    <span class="float-item item-4">🌷</span>
+    <span class="float-item item-5">✨</span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand brand-logo" href="#home">Chelsa<span>.</span></a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i class="bi bi-list fs-2 text-rose"></i>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-lg-3 text-center py-3 py-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. HOME / BERANDA -->
+  <section id="home" class="hero-section d-flex align-items-center min-vh-100">
+    <div class="blob-bg blob-1"></div>
+    <div class="blob-bg blob-2"></div>
+    <div class="container position-relative z-1">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7 text-center text-lg-start" data-aos="fade-up">
+          <span class="badge-pill-soft mb-3 d-inline-block bounce-soft">✨ Welcome to my digital space</span>
+          <h1 class="display-4 fw-bold hero-title mb-3">
+            Halo, Saya <br>
+            <span class="text-gradient">Chelsa Jo Agatha</span>
+          </h1>
+          <p class="lead text-muted-rose mb-4">
+            Saya adalah <span id="typing-text" class="fw-semibold text-rose"></span><span class="cursor-blink">|</span>
+          </p>
+          <p class="text-secondary mb-4 pe-lg-5">
+            Mahasiswi Sistem Informasi yang berfokus pada pengembangan web modern, perancangan antarmuka yang anggun, serta pengelolaan basis data yang terstruktur.
+          </p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+            <a href="#projects" class="btn btn-rose btn-shimmer px-4 py-2 rounded-pill">Lihat Karya Saya</a>
+            <a href="#contact" class="btn btn-outline-rose px-4 py-2 rounded-pill">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center" data-aos="zoom-in" data-aos-delay="150">
+          <div class="profile-frame mx-auto floating-profile">
+            <!-- Ganti nama-foto-anda.jpg dengan nama file foto asli Anda -->
+            <img src="chelsaa.jpeg" alt="Chelsa Jo Agatha" class="profile-img">
+            <div class="floating-card glass-card">
+              <i class="bi bi-heart-fill text-rose"></i>
+              <span>Information Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT ME -->
+  <section id="about" class="section-padding bg-soft-cream">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Kenali Lebih Dekat</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="glass-card p-4 p-md-5 text-center">
+            <h3 class="font-serif h2 text-rose mb-2">Chelsa Jo Agatha</h3>
+            <p class="text-muted small mb-4">Universitas Pamulang • Sistem Informasi</p>
+            <hr class="border-rose-subtle my-4">
+            <div class="row text-center g-3">
+              <div class="col-6">
+                <h4 class="fw-bold text-rose mb-0" id="projectCountDisplay">5+</h4>
+                <small class="text-secondary">Proyek Selesai</small>
+              </div>
+              <div class="col-6">
+                <h4 class="fw-bold text-rose mb-0">Web & UI</h4>
+                <small class="text-secondary">Fokus Utama</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7 ps-lg-5" data-aos="fade-left">
+          <h3 class="font-serif h2 mb-3">Memadukan Logika Pemrograman dengan Estetika Visual</h3>
+          <p class="text-secondary lh-lg mb-3">
+            Perkenalkan, nama saya <strong>Chelsa Jo Agatha</strong>. Saya merupakan mahasiswi program studi Sistem Informasi yang memiliki ketertarikan mendalam pada pengembangan website (<em>Web Development</em>), desain UI/UX, dan analisis data.
+          </p>
+          <p class="text-secondary lh-lg mb-4">
+            Bagi saya, sebuah website tidak hanya harus berjalan dengan logika kode yang bersih dan responsif, tetapi juga harus mampu memberikan pengalaman visual yang nyaman, anggun, dan interaktif.
+          </p>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-heart-fill text-rose"></i>
+                <span>Responsive Web Design</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-heart-fill text-rose"></i>
+                <span>Database & Backend Integration</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-heart-fill text-rose"></i>
+                <span>Clean & Structured Code</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-heart-fill text-rose"></i>
+                <span>UI/UX Prototyping (Figma)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS (DENGAN IKON BENTUK LOVE / HATI) -->
+  <section id="skills" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Keahlian Teknis</span>
+        <h2 class="section-title">My Skills</h2>
+      </div>
+      <div class="row g-4">
+        <!-- Skill 1 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+          <div class="glass-card skill-card p-4 h-100 text-center">
+            <div class="heart-icon-wrapper mx-auto mb-4">
+              <svg viewBox="0 0 24 24" class="heart-svg">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              <i class="bi bi-filetype-html heart-inner-icon"></i>
+            </div>
+            <h5 class="fw-bold">Frontend Web</h5>
+            <p class="small text-secondary mb-3">HTML5, CSS3, JavaScript (ES6+), Bootstrap 5</p>
+            <div class="progress custom-progress">
+              <div class="progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card skill-card p-4 h-100 text-center">
+            <div class="heart-icon-wrapper mx-auto mb-4">
+              <svg viewBox="0 0 24 24" class="heart-svg">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              <i class="bi bi-database heart-inner-icon"></i>
+            </div>
+            <h5 class="fw-bold">Database & Backend</h5>
+            <p class="small text-secondary mb-3">Java Server Pages (JSP), MariaDB, MySQL</p>
+            <div class="progress custom-progress">
+              <div class="progress-bar" style="width: 85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+          <div class="glass-card skill-card p-4 h-100 text-center">
+            <div class="heart-icon-wrapper mx-auto mb-4">
+              <svg viewBox="0 0 24 24" class="heart-svg">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              <i class="bi bi-palette heart-inner-icon"></i>
+            </div>
+            <h5 class="fw-bold">UI/UX & Design</h5>
+            <p class="small text-secondary mb-3">Figma, Wireframing, UML & Activity Diagram</p>
+            <div class="progress custom-progress">
+              <div class="progress-bar" style="width: 88%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card skill-card p-4 h-100 text-center">
+            <div class="heart-icon-wrapper mx-auto mb-4">
+              <svg viewBox="0 0 24 24" class="heart-svg">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              <i class="bi bi-bar-chart-line heart-inner-icon"></i>
+            </div>
+            <h5 class="fw-bold">Data & Tools</h5>
+            <p class="small text-secondary mb-3">Orange Data Mining, Git & GitHub, VS Code</p>
+            <div class="progress custom-progress">
+              <div class="progress-bar" style="width: 82%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PORTFOLIO / PROJECTS + FITUR TAMBAH KARYA & FOTO -->
+  <section id="projects" class="section-padding bg-soft-cream">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="section-subtitle">Karya & Tugas Pilihan</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <!-- Filter Buttons & Tombol Add Karya -->
+      <div class="d-flex justify-content-center align-items-center flex-wrap gap-2 mb-5" data-aos="fade-up">
+        <button class="btn filter-btn active" data-filter="all">Semua</button>
+        <button class="btn filter-btn" data-filter="web">Web App</button>
+        <button class="btn filter-btn" data-filter="ui">UI/UX</button>
+        <button class="btn filter-btn" data-filter="data">Data & Sistem</button>
+        <button class="btn btn-rose btn-shimmer rounded-pill px-3 py-1 ms-md-2" data-bs-toggle="modal" data-bs-target="#addProjectModal">
+          <i class="bi bi-plus-circle me-1"></i> Tambah Karya / Foto
+        </button>
+      </div>
+
+      <div class="row g-4" id="project-grid">
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="web" data-aos="fade-up">
+          <div class="glass-card project-card h-100 overflow-hidden">
+            <div class="project-thumb">
+              <span class="project-tag">Web App</span>
+              <i class="bi bi-hospital fs-1 text-rose"></i>
+            </div>
+            <div class="p-4">
+              <h5 class="fw-bold mb-2">Sistem Informasi Rumah Sakit</h5>
+              <p class="small text-secondary mb-3">
+                Aplikasi web manajemen pasien dan hak akses pengguna (<em>Role Management</em>) berbasis Java Server Pages (JSP) dan database MariaDB.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-badge">JSP</span>
+                <span class="tech-badge">MariaDB</span>
+                <span class="tech-badge">Bootstrap</span>
+              </div>
+              <button class="btn btn-sm btn-outline-rose rounded-pill px-3" onclick="showProjectDetail('Sistem Informasi Rumah Sakit', 'Aplikasi web lengkap dengan fitur autentikasi login, pembagian hak akses admin/staf, serta pengelolaan data rekam medis menggunakan JSP dan MariaDB.')">Detail Proyek</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card project-card h-100 overflow-hidden">
+            <div class="project-thumb">
+              <span class="project-tag">Web App</span>
+              <i class="bi bi-person-badge fs-1 text-rose"></i>
+            </div>
+            <div class="p-4">
+              <h5 class="fw-bold mb-2">Personal Portfolio Website</h5>
+              <p class="small text-secondary mb-3">
+                Website portofolio interaktif responsif dengan konsep <em>Soft Pink Glassmorphism</em> menggunakan HTML5, CSS3, JavaScript, dan Bootstrap 5.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-badge">HTML/CSS</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Bootstrap 5</span>
+              </div>
+              <button class="btn btn-sm btn-outline-rose rounded-pill px-3" onclick="showProjectDetail('Personal Portfolio Website', 'Proyek Pemrograman Web 1 yang dirancang responsif untuk perangkat mobile maupun desktop dengan animasi halus dan fitur unggah karya interaktif.')">Detail Proyek</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="ui" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card project-card h-100 overflow-hidden">
+            <div class="project-thumb">
+              <span class="project-tag">UI/UX Design</span>
+              <i class="bi bi-bag-heart fs-1 text-rose"></i>
+            </div>
+            <div class="p-4">
+              <h5 class="fw-bold mb-2">UI/UX Aplikasi E-Commerce Kecantikan</h5>
+              <p class="small text-secondary mb-3">
+                Perancangan prototipe antarmuka aplikasi belanja produk perawatan kulit dengan fokus pada kemudahan navigasi dan estetika pastel.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-badge">Figma</span>
+                <span class="tech-badge">Prototyping</span>
+                <span class="tech-badge">UI Design</span>
+              </div>
+              <button class="btn btn-sm btn-outline-rose rounded-pill px-3" onclick="showProjectDetail('UI/UX Aplikasi E-Commerce Kecantikan', 'Mencakup riset pengguna, wireframe, design system palet warna pastel, hingga prototipe interaktif di Figma.')">Detail Proyek</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="data" data-aos="fade-up">
+          <div class="glass-card project-card h-100 overflow-hidden">
+            <div class="project-thumb">
+              <span class="project-tag">Business Intelligence</span>
+              <i class="bi bi-diagram-3 fs-1 text-rose"></i>
+            </div>
+            <div class="p-4">
+              <h5 class="fw-bold mb-2">Analisis Klasifikasi Data Pelanggan</h5>
+              <p class="small text-secondary mb-3">
+                Pemodelan visual dan evaluasi algoritma klasifikasi untuk memprediksi pola perilaku konsumen menggunakan Orange Data Mining.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-badge">Orange Data Mining</span>
+                <span class="tech-badge">Data Analysis</span>
+              </div>
+              <button class="btn btn-sm btn-outline-rose rounded-pill px-3" onclick="showProjectDetail('Analisis Klasifikasi Data Pelanggan', 'Mengolah dataset penjualan menggunakan metode Decision Tree dan visualisasi distribusi data pada mata kuliah Business Intelligence.')">Detail Proyek</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card project-card h-100 overflow-hidden">
+            <div class="project-thumb">
+              <span class="project-tag">Web App</span>
+              <i class="bi bi-journal-check fs-1 text-rose"></i>
+            </div>
+            <div class="p-4">
+              <h5 class="fw-bold mb-2">Aplikasi Manajemen Tugas Mahasiswa</h5>
+              <p class="small text-secondary mb-3">
+                Aplikasi pencatat jadwal kuliah dan tenggat tugas harian berbasis web dengan penyimpanan lokal (<em>Local Storage</em>) JavaScript.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">DOM</span>
+                <span class="tech-badge">CSS Grid</span>
+              </div>
+              <button class="btn btn-sm btn-outline-rose rounded-pill px-3" onclick="showProjectDetail('Aplikasi Manajemen Tugas Mahasiswa', 'Memungkinkan pengguna menambah, menandai selesai, memfilter prioritas tugas, dan menyimpan data secara otomatis di browser.')">Detail Proyek</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Mari Terhubung</span>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <div class="glass-card p-4 p-md-5">
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label small fw-semibold">Nama Lengkap</label>
+                  <input type="text" id="senderName" class="form-control custom-input" placeholder="Masukkan nama Anda" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-semibold">Alamat Email</label>
+                  <input type="email" id="senderEmail" class="form-control custom-input" placeholder="nama@email.com" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label small fw-semibold">Pesan</label>
+                  <textarea id="senderMessage" rows="4" class="form-control custom-input" placeholder="Tulis pesan atau kolaborasi..." required></textarea>
+                </div>
+                <div class="col-12 text-center mt-4">
+                  <button type="submit" class="btn btn-rose btn-shimmer px-5 py-2 rounded-pill">
+                    <i class="bi bi-send me-2"></i>Kirim Pesan
+                  </button>
+                </div>
+              </div>
+            </form>
+            <div id="formAlert" class="alert alert-success mt-3 d-none rounded-4 text-center" role="alert"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FOOTER -->
+  <footer class="footer-section py-4 text-center">
+    <div class="container">
+      <div class="d-flex justify-content-center gap-3 mb-3">
+        <a href="https://github.com" target="_blank" class="social-circle"><i class="bi bi-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="social-circle"><i class="bi bi-linkedin"></i></a>
+        <a href="https://instagram.com" target="_blank" class="social-circle"><i class="bi bi-instagram"></i></a>
+      </div>
+      <p class="mb-0 small text-secondary">
+        &copy; 2026 <strong>Chelsa Jo Agatha</strong>. Dibuat dengan penuh ketelitian untuk Project Pemrograman Web 1.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-card border-0 p-3">
+        <div class="modal-header border-0">
+          <h5 class="modal-title font-serif fw-bold text-rose" id="modalTitle">Judul Proyek</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-secondary" id="modalDesc">
+          Deskripsi lengkap proyek.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Tambah Karya / Upload Foto Sendiri -->
+  <div class="modal fade" id="addProjectModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-card border-0 p-3">
+        <div class="modal-header border-0">
+          <h5 class="modal-title font-serif fw-bold text-rose">✨ Tambah Karya atau Foto Baru</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="addProjectForm">
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Judul Karya / Proyek</label>
+              <input type="text" id="newProjectTitle" class="form-control custom-input" placeholder="Contoh: Desain Poster / Web Toko Kue" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Kategori</label>
+              <select id="newProjectCategory" class="form-select custom-input">
+                <option value="web">Web App</option>
+                <option value="ui">UI/UX</option>
+                <option value="data">Data & Sistem</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Unggah Foto Karya (Opsional)</label>
+              <input type="file" id="newProjectImage" class="form-control custom-input" accept="image/*">
+              <small class="text-muted">Pilih foto dari perangkat Anda untuk ditampilkan di kartu.</small>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Tools / Teknologi (pisahkan dengan koma)</label>
+              <input type="text" id="newProjectTech" class="form-control custom-input" placeholder="Contoh: HTML, CSS, Figma" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Deskripsi Singkat</label>
+              <textarea id="newProjectDesc" rows="3" class="form-control custom-input" placeholder="Ceritakan singkat tentang karya ini..." required></textarea>
+            </div>
+            <div class="text-end">
+              <button type="submit" class="btn btn-rose rounded-pill px-4">Simpan & Tampilkan</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle & AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

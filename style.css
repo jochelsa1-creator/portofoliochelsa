@@ -1,0 +1,470 @@
+:root {
+  --bg-main: #FFF9FA;
+  --bg-cream: #FDF2F5;
+  --rose-primary: #C86D84;
+  --rose-dark: #9E475E;
+  --rose-light: #F7D6DF;
+  --text-dark: #3B2B30;
+  --text-muted: #7A636A;
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(200, 109, 132, 0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.font-serif {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.text-rose {
+  color: var(--rose-primary) !important;
+}
+
+.text-muted-rose {
+  color: var(--text-muted);
+}
+
+.bg-soft-cream {
+  background-color: var(--bg-cream);
+}
+
+/* =========================================================
+   ANIMASI LUCU & MENARIK (FLOATING SPARKLES, BOUNCE, SHIMMER)
+   ========================================================= */
+.floating-decorations {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.float-item {
+  position: absolute;
+  font-size: 1.3rem;
+  opacity: 0.45;
+  animation: floatUpDown 6s ease-in-out infinite;
+}
+
+.item-1 { top: 18%; left: 6%; animation-delay: 0s; }
+.item-2 { top: 32%; right: 8%; animation-delay: 1.2s; }
+.item-3 { top: 65%; left: 4%; animation-delay: 2.4s; }
+.item-4 { top: 78%; right: 7%; animation-delay: 3.1s; }
+.item-5 { top: 48%; left: 48%; animation-delay: 1.8s; font-size: 1rem; }
+
+@keyframes floatUpDown {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-18px) rotate(10deg); }
+}
+
+.floating-profile {
+  animation: gentleFloat 4.5s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.bounce-soft {
+  animation: softPulse 2.8s infinite;
+}
+
+@keyframes softPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+
+.cursor-blink {
+  color: var(--rose-primary);
+  font-weight: 700;
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Efek Kilau Tombol */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+
+.btn-shimmer:hover::after {
+  left: 130%;
+}
+
+/* Navbar Glassmorphism */
+.glass-nav {
+  background: rgba(255, 249, 250, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--glass-border);
+  transition: all 0.3s ease;
+}
+
+.brand-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.brand-logo span {
+  color: var(--rose-primary);
+}
+
+.nav-link {
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--rose-primary) !important;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+
+.blob-bg {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  z-index: 0;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.blob-1 {
+  width: 350px;
+  height: 350px;
+  background: #F6C3D0;
+  top: 10%;
+  left: -5%;
+}
+
+.blob-2 {
+  width: 300px;
+  height: 300px;
+  background: #FADCE4;
+  bottom: 10%;
+  right: 5%;
+}
+
+.badge-pill-soft {
+  background-color: var(--rose-light);
+  color: var(--rose-dark);
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  line-height: 1.15;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--rose-dark), var(--rose-primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Profile Frame Bulat Utuh */
+.profile-frame {
+  position: relative !important;
+  width: 300px !important;
+  height: 300px !important;
+  border-radius: 50% !important;
+  padding: 10px !important;
+  background: linear-gradient(145deg, #FFFFFF, var(--rose-light)) !important;
+  box-shadow: 0 20px 45px rgba(158, 71, 94, 0.18) !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.profile-img {
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  border-radius: 50% !important;
+  display: block !important;
+}
+
+.floating-card {
+  position: absolute !important;
+  bottom: -10px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  white-space: nowrap !important;
+  padding: 8px 18px !important;
+  border-radius: 50px !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  z-index: 3 !important;
+}
+
+/* =========================================================
+   IKON BENTUK LOVE (HATI) DI BAGIAN MY SKILLS
+   ========================================================= */
+.heart-icon-wrapper {
+  position: relative;
+  width: 74px;
+  height: 74px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.skill-card:hover .heart-icon-wrapper {
+  transform: scale(1.15) rotate(-4deg);
+}
+
+.heart-svg {
+  width: 100%;
+  height: 100%;
+  fill: var(--rose-light);
+  filter: drop-shadow(0 6px 12px rgba(200, 109, 132, 0.25));
+  transition: fill 0.3s ease;
+}
+
+.skill-card:hover .heart-svg {
+  fill: var(--rose-primary);
+}
+
+.heart-inner-icon {
+  position: absolute;
+  font-size: 1.35rem;
+  color: var(--rose-dark);
+  margin-top: -3px;
+  transition: color 0.3s ease;
+}
+
+.skill-card:hover .heart-inner-icon {
+  color: #FFFFFF;
+}
+
+/* Buttons */
+.btn-rose {
+  background-color: var(--rose-primary);
+  color: #fff;
+  border: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-rose:hover {
+  background-color: var(--rose-dark);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(200, 109, 132, 0.3);
+}
+
+.btn-outline-rose {
+  border: 1.5px solid var(--rose-primary);
+  color: var(--rose-primary);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-rose:hover {
+  background-color: var(--rose-primary);
+  color: #fff;
+}
+
+/* Sections & Glass Cards */
+.section-padding {
+  padding: 90px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.section-subtitle {
+  color: var(--rose-primary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(59, 43, 48, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover,
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(200, 109, 132, 0.16);
+}
+
+.custom-progress {
+  height: 6px;
+  background-color: #F3E2E6;
+  border-radius: 10px;
+}
+
+.custom-progress .progress-bar {
+  background-color: var(--rose-primary);
+  border-radius: 10px;
+}
+
+/* Projects */
+.filter-btn {
+  border-radius: 50px;
+  padding: 6px 20px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  border: 1px solid var(--glass-border);
+  background: #fff;
+  transition: all 0.25s ease;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: var(--rose-primary);
+  color: #fff;
+  border-color: var(--rose-primary);
+}
+
+.project-thumb {
+  height: 170px;
+  background: linear-gradient(135deg, #FCE7ED, #F7D6DF);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--rose-dark);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 50px;
+  z-index: 2;
+}
+
+.tech-badge {
+  background-color: var(--bg-cream);
+  color: var(--rose-dark);
+  border: 1px solid var(--rose-light);
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 8px;
+}
+
+/* Form & Footer */
+.custom-input {
+  border-radius: 14px;
+  border: 1px solid var(--glass-border);
+  padding: 12px 16px;
+  background-color: rgba(255, 255, 255, 0.92);
+}
+
+.custom-input:focus {
+  border-color: var(--rose-primary);
+  box-shadow: 0 0 0 0.2rem rgba(200, 109, 132, 0.15);
+}
+
+.footer-section {
+  background-color: var(--bg-cream);
+  border-top: 1px solid var(--glass-border);
+}
+
+.social-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--rose-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--glass-border);
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.social-circle:hover {
+  background: var(--rose-primary);
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .profile-frame {
+    width: 240px !important;
+    height: 240px !important;
+  }
+  .section-padding {
+    padding: 65px 0;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+}
